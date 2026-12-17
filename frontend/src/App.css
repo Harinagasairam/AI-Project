@@ -1,0 +1,57 @@
+#root { min-height: 100vh; }
+.app-shell { min-height: 100vh; }
+.topbar { background: #14213d; color: white; padding: 34px max(5vw, 22px); display:flex; justify-content:space-between; align-items:center; gap:20px; }
+.topbar h1 { font: 800 clamp(24px, 4vw, 36px) Manrope, sans-serif; margin: 5px 0; }
+.subtitle { color:#c4cee0; margin:8px 0 0; }
+.eyebrow { color:#6681b5; font-size:11px; font-weight:700; letter-spacing:1.5px; margin:0 0 8px; }
+.topbar .eyebrow { color:#9eb7e8; }
+.connection { border-radius:30px; padding:10px 14px; font-size:13px; white-space:nowrap; }
+.connection.online { background:#dcfce7; color:#166534; }
+.connection.offline { background:#fee2e2; color:#991b1b; }
+.dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:currentColor; margin-right:7px; }
+.content { width:min(1160px, 92%); margin:28px auto 60px; }
+.stats-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:15px; margin-bottom:18px; }
+.stat-card,.panel { background:white; border:1px solid #e8ecf4; border-radius:15px; box-shadow:0 5px 18px #18294b08; }
+.stat-card { padding:20px; }
+.stat-card span { color:#69758b; font-size:13px; }
+.stat-card strong { display:block; font:800 30px Manrope,sans-serif; margin-top:8px; color:#244b91; }
+.panel { padding:24px; margin-bottom:18px; }
+.panel h2 { font:700 20px Manrope,sans-serif; margin:0 0 16px; }
+.section-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.section-heading h2 { margin-bottom:4px; }
+.tag { background:#eaf0ff; color:#3158a3; border-radius:30px; padding:7px 11px; font-size:12px; }
+.helper { color:#718096; font-size:13px; line-height:1.6; }
+.chat-form { display:flex; flex-direction:column; gap:10px; }
+textarea,input,select { width:100%; border:1px solid #dce2ed; border-radius:9px; padding:12px; background:white; color:#172033; outline:none; }
+textarea:focus,input:focus,select:focus { border-color:#527bd0; box-shadow:0 0 0 3px #527bd018; }
+button { border:0; border-radius:9px; background:#315fc0; color:white; padding:11px 16px; font-weight:600; }
+button:hover { background:#244b9c; }
+button:disabled { opacity:.55; cursor:not-allowed; }
+button.secondary { background:#edf2fc; color:#3158a3; }
+button.danger { background:#fee2e2; color:#991b1b; }
+.assistant-reply { background:#f3f7ff; border:1px solid #dce7ff; border-radius:10px; padding:15px; margin-top:15px; line-height:1.6; white-space:pre-wrap; }
+.assistant-reply h3 { margin:0 0 7px; font-size:14px; }
+.assistant-reply p { margin:0; }
+.tool-details { margin-top:12px; color:#53627b; font-size:13px; }
+.tool-details pre,.approval-card pre { white-space:pre-wrap; overflow-wrap:anywhere; background:#f6f8fc; border-radius:8px; padding:12px; font:12px/1.6 ui-monospace,monospace; }
+.two-columns { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.stack-form { display:grid; gap:13px; }
+.stack-form label { color:#59667b; font-size:13px; display:grid; gap:7px; }
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; text-align:left; font-size:13px; }
+th,td { padding:13px 10px; border-bottom:1px solid #edf0f5; }
+th { color:#728099; font-weight:600; background:#fafbfe; }
+.status-pill { display:inline-block; border-radius:20px; padding:5px 9px; font-size:11px; font-weight:700; background:#e9eef7; color:#475569; }
+.status-pill.pending { background:#fff1d6; color:#965b00; }
+.status-pill.approved,.status-pill.delivered { background:#dcfce7; color:#166534; }
+.status-pill.rejected { background:#fee2e2; color:#991b1b; }
+.empty { color:#8a95a8; font-size:13px; }
+.approval-list { display:grid; gap:12px; }
+.approval-card { border:1px solid #e6eaf1; border-radius:11px; padding:16px; }
+.approval-card p { font-size:13px; color:#536078; }
+.approval-top { display:flex; justify-content:space-between; align-items:center; }
+.actions { display:flex; gap:9px; flex-wrap:wrap; }
+.notice { background:#eaf6ee; color:#21643a; border:1px solid #c9ead3; padding:12px 15px; border-radius:9px; margin-bottom:16px; font-size:13px; }
+footer { text-align:center; color:#8b96a8; padding:22px; font-size:12px; }
+@media(max-width:800px) { .stats-grid { grid-template-columns:repeat(2,1fr); } .two-columns { grid-template-columns:1fr; } .topbar { align-items:flex-start; flex-direction:column; } }
+@media(max-width:480px) { .stats-grid { grid-template-columns:1fr 1fr; gap:9px; } .stat-card { padding:14px; } .panel { padding:17px; } }
